@@ -1,8 +1,8 @@
 # Ali Hassan — Shopify Developer
 
-Shopify developer since **October 2018**. I build Shopify and Shopify Plus stores end to end:
-Online Store 2.0 themes from scratch, custom sections and blocks, and app setup,
-editing and customisation — including Klaviyo email templates.
+Shopify and e-commerce developer since October 2018, BS Software Engineering. I build Shopify and Shopify Plus stores end to end — themes, sections, apps, integrations and storefront features, whatever the store needs — and I pick up new tools quickly.
+
+
 
 - **1,000+ orders** completed and a **4.7★ rating across 620 reviews** on
   [Fiverr](https://www.fiverr.com/shopifyexpert2)
