@@ -19,7 +19,7 @@ Shopify and e-commerce developer since October 2018, BS Software Engineering. I 
 | Themes | Shopify Plus 2.0 themes from scratch, custom sections/blocks with schema settings |
 | Storefront features | Sticky add-to-cart, free-shipping progress bar, product badges from metafields, FAQ accordions |
 | Apps | Installing, editing and customising Shopify apps; payment gateways; print-on-demand (Printful / Printify) |
-| Custom features | Bundle builder, cart drawer with upsell, quick view, mega menu — paid-app features built into the theme, no app needed |
+| Custom features | Bundle builder, cart drawer with upsell, quick view, mega menu — paid-app features in theme code, no app needed |
 | Performance | Responsive, speed-focused storefronts; image and script loading discipline |
 
 ## Live stores I have worked on
@@ -30,7 +30,7 @@ Shopify and e-commerce developer since October 2018, BS Software Engineering. I 
 
 ## Repositories
 
-- **shopify-advanced-sections** — bundle builder, cart drawer, mega menu, quick view and other paid-app alternatives, free to use
+- **shopify-advanced-sections** — Advanced sections I use in client stores: bundle builder, cart drawer, mega menu, quick view and more. Free to use.
 - **shopify-os2-sections** — production-ready Online Store 2.0 sections with schema settings
 - **shopify-performance-toolkit** — snippets and checklists I use to keep storefronts fast
 
